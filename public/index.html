@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomad: Smart Travel Tracker</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#EEF0FB', 100: '#DDE0F7', 200: '#B9C0EF',
+                            500: '#7B85DC', 600: '#5E6AD2', 700: '#4A56C0',
+                            800: '#3A45A8', 900: '#2A3284',
+                        },
+                        neutral: {
+                            50: '#F8FAFC', 100: '#F1F5F9', 200: '#E2E8F0',
+                            300: '#CBD5E1', 400: '#94A3B8', 500: '#64748B',
+                            600: '#475569', 700: '#334155', 800: '#1E293B',
+                            900: '#0F172A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@18.3.1",
+        "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+        "react-dom": "https://esm.sh/react-dom@18.3.1",
+        "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+        "lucide-react": "https://esm.sh/lucide-react@0.400.0?external=react,react-dom",
+        "date-fns": "https://esm.sh/date-fns@3.6.0",
+        "framer-motion": "https://esm.sh/framer-motion@11?external=react,react-dom"
+      }
+    }
+    </script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="bg-neutral-50 dark:bg-neutral-950">
+    <div id="root"></div>
+    <script type="text/babel" data-type="module" data-presets="react" src="/app.js"></script>
+</body>
+</html>
